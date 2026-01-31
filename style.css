@@ -1,0 +1,267 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000;
+    color: #fff;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+}
+.quick-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.quick-card {
+    padding: 20px 30px;
+    background: #111;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.quick-card:hover {
+    background: #e10600;
+}
+
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+
+.hero {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-content button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff0000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.superstars {
+    padding: 40px 20px;
+    background: #111;
+    color: #fff;
+}
+
+.superstars h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.star-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.star-card {
+    background: #1c1c1c;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.star-card:hover {
+    transform: scale(1.05);
+}
+
+.star-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.star-card h3 {
+    padding: 12px;
+    font-size: 16px;
+}
+.star-card a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+
+
+.feature-cards {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;   
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;       
+    height: 180px;     
+    object-fit: cover; 
+    display: block;    
+}
+.card a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+
+
+.video-highlights {
+    padding: 40px 20px;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.video-card {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #000;
+}
+
+.video-link {
+    display: block;
+    position: relative;
+    text-decoration: none;
+    color: white;
+}
+
+
+.video-card img {
+    width: 100%;
+    height: 260px;          
+    object-fit: cover;     
+    display: block;
+}
+
+
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 48px;
+    background: rgba(0,0,0,0.65);
+    padding: 14px 20px;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+
+.video-title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    font-size: 1rem;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+
+.video-card:hover img {
+    transform: scale(1.05);
+    transition: 0.4s ease;
+}
+
+
+
+footer {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+
+@media (max-width: 768px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .video-card img {
+        height: 200px;
+    }
+}
+
